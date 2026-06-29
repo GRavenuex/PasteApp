@@ -3,7 +3,7 @@ import Navbar from './components/Navbar';
 import './App.css'
 import Viewpaste from './components/Viewpaste';
 import Home from './components/Home';
-import Paste from './components/paste';
+import Paste from './components/Paste';
 import { RouterProvider } from 'react-router-dom';
 const router = createBrowserRouter(
   [
